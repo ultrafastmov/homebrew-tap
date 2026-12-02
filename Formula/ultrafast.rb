@@ -5,15 +5,15 @@ class Ultrafast < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ultrafastmov/ultrafast/releases/download/v0.2.2/ultrafast-0.2.2-aarch64-apple-darwin.tar.gz"
-      sha256 "813cc3fa8bb29a7cea61e4371f65cec4c9fe6c9065c0bcfed1944aed5b8f574b"
+      url "https://github.com/ultrafastmov/ultrafast/releases/download/v0.2.3/ultrafast-0.2.3-aarch64-apple-darwin.tar.gz"
+      sha256 "4900aacbcd5f82d5c2606afb453112c384ec3bdbc0572899a5dbc2c484c1ce85"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/ultrafastmov/ultrafast/releases/download/v0.2.2/ultrafast-0.2.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "41392acd698849509190a525a333ceed5ce5b17f2b89c099c6e8540df7faa5aa"
+      url "https://github.com/ultrafastmov/ultrafast/releases/download/v0.2.3/ultrafast-0.2.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7259ab591319db9079e10490e969e440285fd08b7b89fd5ef5827d56d92f1c84"
     end
   end
 
